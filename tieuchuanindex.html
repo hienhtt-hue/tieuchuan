@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiêu Chuẩn Căn Tin - Việt Mỹ Âu Cơ</title>
+    
+    <!-- Google Fonts: Roboto -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        roboto: ['Roboto', 'sans-serif'],
+                    },
+                    colors: {
+                        vmRed: '#9a0036',
+                        vmRedLight: '#b81d54',
+                        vmRedDark: '#6b0024',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: #f3f4f6;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239a0036' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        .rule-card {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .rule-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(154, 0, 54, 0.1), 0 4px 6px -2px rgba(154, 0, 54, 0.05);
+        }
+    </style>
+</head>
+<body class="text-gray-800 antialiased min-h-screen">
+
+    <!-- Header -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex items-center gap-4">
+                    <img src="https://cdn2.tuoitre.vn/thumb_w/480/471584752817336320/2025/5/17/photo-1747464168345-1747464168477929651315.jpg" 
+                         alt="Logo Việt Mỹ" 
+                         class="h-12 object-contain"
+                         onerror="this.src='https://via.placeholder.com/150x50?text=LOGO+VIET+MY'">
+                    <div class="hidden sm:block h-8 w-px bg-gray-300"></div>
+                    <span class="hidden sm:block text-vmRed font-bold text-lg">CƠ SỞ ÂU CƠ</span>
+                </div>
+                <div class="text-right">
+                    <h1 class="text-xl md:text-2xl font-black text-vmRed uppercase">Tiêu Chuẩn Căn Tin</h1>
+                </div>
+            </div>
+        </div>
+        <div class="h-1 bg-gradient-to-r from-vmRedDark via-vmRed to-vmRedLight"></div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        
+        <!-- Welcome / Notice Banner -->
+        <div class="bg-white rounded-xl shadow-sm border-l-4 border-vmRed p-6 mb-8 flex flex-col md:flex-row gap-6 items-center">
+            <div class="bg-red-50 p-4 rounded-full text-vmRed shrink-0">
+                <i class="fas fa-bullhorn text-3xl"></i>
+            </div>
+            <div>
+                <h2 class="text-xl font-bold text-gray-800 mb-2">Thông điệp từ Quản lý / Giám sát</h2>
+                <p class="text-gray-600 leading-relaxed">
+                    Tài liệu này là <strong>bộ quy chuẩn bắt buộc</strong> đối với toàn bộ nhân viên phục vụ và bán hàng tại căn tin. Mục tiêu của chúng ta là mang đến những bữa ăn <strong>Sạch Sẽ - An Toàn - Vui Vẻ</strong> cho toàn thể học sinh và giáo viên Hệ thống trường Việt Mỹ. Yêu cầu 100% nhân viên nắm rõ và nghiêm túc thực hiện.
+                </p>
+            </div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            
+            <!-- Left Column: Detailed Rules -->
+            <div class="lg:col-span-8 space-y-8">
+                
+                <!-- Section 1: Tác phong -->
+                <section class="bg-white rounded-xl shadow-sm overflow-hidden rule-card border border-gray-100">
+                    <div class="bg-vmRed text-white px-6 py-4 flex items-center gap-3">
+                        <i class="fas fa-user-shield text-xl"></i>
+                        <h3 class="text-lg font-bold uppercase tracking-wide">1. Tác Phong & Vệ Sinh Cá Nhân</h3>
+                    </div>
+                    <div class="p-6">
+                        <ul class="space-y-4">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                                <div>
+                                    <strong class="text-gray-800">Đồng phục chuẩn:</strong> Mặc đồng phục căn tin sạch sẽ, phẳng phiu. Không mặc đồ nhà, đồ ngủ khi đứng quầy.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                                <div>
+                                    <strong class="text-vmRed">Bắt buộc sử dụng đồ bảo hộ:</strong> Luôn đội mũ trùm kín tóc, đeo khẩu trang y tế và găng tay khi tiếp xúc với thực phẩm trong suốt ca làm việc.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                                <div>
+                                    <strong class="text-gray-800">Vệ sinh cá nhân:</strong> Móng tay cắt ngắn, không sơn móng. Không đeo trang sức rườm rà (nhẫn, vòng tay) khi chế biến và múc thức ăn.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-check-circle text-green-500 mt-1"></i>
+                                <div>
+                                    <strong class="text-gray-800">Rửa tay:</strong> Rửa tay bằng xà phòng diệt khuẩn trước khi vào ca, sau khi đi vệ sinh và sau khi xử lý rác thải.
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Section 2: Vệ sinh an toàn thực phẩm -->
+                <section class="bg-white rounded-xl shadow-sm overflow-hidden rule-card border border-gray-100">
+                    <div class="bg-vmRed text-white px-6 py-4 flex items-center gap-3">
+                        <i class="fas fa-utensils text-xl"></i>
+                        <h3 class="text-lg font-bold uppercase tracking-wide">2. An Toàn Vệ Sinh Thực Phẩm</h3>
+                    </div>
+                    <div class="p-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <ul class="space-y-4">
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-exclamation-triangle text-amber-500 mt-1"></i>
+                                    <div>
+                                        <strong class="text-gray-800">Không dùng tay không:</strong> Tuyệt đối sử dụng kẹp, muôi, thìa sạch để gắp thức ăn chín.
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-exclamation-triangle text-amber-500 mt-1"></i>
+                                    <div>
+                                        <strong class="text-gray-800">Bảo quản:</strong> Khay thức ăn phải luôn có nắp đậy hoặc nằm trong tủ kính. Đảm bảo thức ăn luôn được giữ nóng.
+                                    </div>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i class="fas fa-exclamation-triangle text-amber-500 mt-1"></i>
+                                    <div>
+                                        <strong class="text-gray-800">Phân loại:</strong> Dụng cụ (dao, thớt) dùng cho đồ sống và đồ chín phải tách biệt hoàn toàn.
+                                    </div>
+                                </li>
+                            </ul>
+                            <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                                <h4 class="font-bold text-vmRed mb-2 text-sm uppercase">Quy tắc 3 KHÔNG</h4>
+                                <ul class="text-sm space-y-2 text-gray-600">
+                                    <li><i class="fas fa-times text-red-500 mr-2"></i> KHÔNG bán thức ăn qua ngày, ôi thiu.</li>
+                                    <li><i class="fas fa-times text-red-500 mr-2"></i> KHÔNG để côn trùng (ruồi, kiến) xuất hiện khu vực bày thức ăn.</li>
+                                    <li><i class="fas fa-times text-red-500 mr-2"></i> KHÔNG hút thuốc, ăn uống riêng tư trong khu vực phục vụ.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Section 3: Phục vụ & Giao tiếp -->
+                <section class="bg-white rounded-xl shadow-sm overflow-hidden rule-card border border-gray-100">
+                    <div class="bg-vmRed text-white px-6 py-4 flex items-center gap-3">
+                        <i class="fas fa-smile text-xl"></i>
+                        <h3 class="text-lg font-bold uppercase tracking-wide">3. Tiêu Chuẩn Phục Vụ</h3>
+                    </div>
+                    <div class="p-6 flex flex-col sm:flex-row gap-6 items-center">
+                        <div class="flex-1 space-y-4">
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-heart text-vmRed mt-1"></i>
+                                <div>
+                                    <strong class="text-gray-800">Chào hỏi:</strong> Luôn tươi cười, dùng từ ngữ lịch sự với học sinh (VD: "Con ăn gì?", "Cô gửi con nhé").
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-heart text-vmRed mt-1"></i>
+                                <div>
+                                    <strong class="text-gray-800">Tôn trọng:</strong> Lễ phép khi giao tiếp với giáo viên, cán bộ nhân viên nhà trường.
+                                </div>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <i class="fas fa-heart text-vmRed mt-1"></i>
+                                <div>
+                                    <strong class="text-gray-800">Xử lý tình huống:</strong> Khi có sự cố (đổ thức ăn, học sinh làm rơi), nhanh chóng hỗ trợ dọn dẹp với thái độ vui vẻ, không cáu gắt quát mắng.
+                                </div>
+                            </li>
+                        </div>
+                    </div>
+                </section>
+            </div>
+
+            <!-- Right Column: Images & Checklists -->
+            <div class="lg:col-span-4 space-y-6">
+                
+                <!-- Hình ảnh minh họa chuẩn mực -->
+                <div class="bg-white rounded-xl shadow-sm border border-gray-100 overflow-hidden">
+                    <div class="p-4 border-b border-gray-100 bg-gray-50">
+                        <h3 class="font-bold text-gray-800"><i class="fas fa-camera text-vmRed mr-2"></i>Hình Ảnh Tiêu Chuẩn</h3>
+                    </div>
+                    <div class="p-4 space-y-4">
+                        <!-- Image 1 -->
+                        <div>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" class="w-full h-48 object-cover rounded-lg shadow-sm border border-gray-200">
+                                <!-- Background Wall -->
+                                <rect width="400" height="150" fill="#f8fafc"/>
+                                
+                                <!-- Background Glass Display Counter -->
+                                <rect y="150" width="400" height="20" fill="#e2e8f0"/> <!-- Counter Top edge -->
+                                <rect y="170" width="400" height="130" fill="#cbd5e1"/> <!-- Counter Front -->
+                                
+                                <!-- Blurred Trays behind glass -->
+                                <rect x="50" y="175" width="55" height="15" fill="#fca5a5" rx="3" opacity="0.8"/>
+                                <rect x="120" y="175" width="55" height="15" fill="#fde047" rx="3" opacity="0.8"/>
+                                <rect x="225" y="175" width="55" height="15" fill="#fde047" rx="3" opacity="0.8"/>
+                                <rect x="295" y="175" width="55" height="15" fill="#ef4444" rx="3" opacity="0.8"/>
+                                
+                                <!-- Glass glare/reflection -->
+                                <path d="M 0 150 L 400 150 L 330 220 L 0 220 Z" fill="#ffffff" opacity="0.4"/>
+                                <path d="M 0 230 L 400 230 L 400 235 L 0 235 Z" fill="#ffffff" opacity="0.5"/>
+
+                                <!-- Character Base (Shirt & Shoulders) -->
+                                <path d="M 110 300 C 110 190, 290 190, 290 300" fill="#ffffff" stroke="#e5e7eb" stroke-width="2"/>
+                                
+                                <!-- Apron -->
+                                <path d="M 155 200 L 120 300 L 280 300 L 245 200" fill="#9a0036"/>
+                                <path d="M 155 200 L 200 240 L 245 200 Z" fill="#ffffff"/> <!-- V-Neck Cutout for Apron -->
+                                <path d="M 200 240 L 160 300 M 200 240 L 240 300" stroke="#7e002c" stroke-width="1.5"/> <!-- Apron Folds -->
+
+                                <!-- Collar -->
+                                <path d="M 175 190 L 200 215 L 225 190 L 200 165 Z" fill="#f8fafc" stroke="#e5e7eb" stroke-width="1.5"/>
+                                <circle cx="200" cy="225" r="3" fill="#cbd5e1"/> <!-- Shirt Button -->
+
+                                <!-- Neck -->
+                                <rect x="188" y="150" width="24" height="25" fill="#fcdbb6"/>
+
+                                <!-- Face Background (Head) -->
+                                <ellipse cx="200" cy="115" rx="44" ry="46" fill="#fcdbb6"/>
+
+                                <!-- Ears -->
+                                <ellipse cx="156" cy="120" rx="6" ry="10" fill="#fcdbb6"/>
+                                <ellipse cx="244" cy="120" rx="6" ry="10" fill="#fcdbb6"/>
+
+                                <!-- Hair Base (Behind Face) -->
+                                <path d="M 148 100 C 140 130, 145 150, 160 145 C 160 120, 160 100, 160 100 Z" fill="#5c3818"/>
+                                <path d="M 252 100 C 260 130, 255 150, 240 145 C 240 120, 240 100, 240 100 Z" fill="#5c3818"/>
+
+                                <!-- Front Hair Bangs -->
+                                <path d="M 148 90 C 150 60, 210 60, 210 70 C 190 75, 170 85, 156 125 C 150 115, 146 100, 148 90 Z" fill="#5c3818"/>
+                                <path d="M 252 90 C 250 60, 210 60, 210 70 C 225 75, 240 85, 244 125 C 250 115, 254 100, 252 90 Z" fill="#5c3818"/>
+
+                                <!-- Eyes -->
+                                <circle cx="178" cy="110" r="4.5" fill="#29160b"/>
+                                <circle cx="222" cy="110" r="4.5" fill="#29160b"/>
+                                <!-- Eye Glints -->
+                                <circle cx="179.5" cy="108.5" r="1.5" fill="#ffffff"/>
+                                <circle cx="223.5" cy="108.5" r="1.5" fill="#ffffff"/>
+                                <!-- Eyelashes -->
+                                <path d="M 168 107 Q 173 103, 180 107" fill="none" stroke="#29160b" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M 232 107 Q 227 103, 220 107" fill="none" stroke="#29160b" stroke-width="2" stroke-linecap="round"/>
+                                <!-- Eyebrows -->
+                                <path d="M 168 100 Q 173 96, 181 100" fill="none" stroke="#5c3818" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M 232 100 Q 227 96, 219 100" fill="none" stroke="#5c3818" stroke-width="2.5" stroke-linecap="round"/>
+
+                                <!-- Medical Mask -->
+                                <!-- Straps -->
+                                <path d="M 158 120 L 165 125 M 242 120 L 235 125" fill="none" stroke="#ffffff" stroke-width="2"/>
+                                <!-- Mask Body -->
+                                <path d="M 160 125 C 160 170, 240 170, 240 125 C 240 115, 160 115, 160 125 Z" fill="#bae6fd" stroke="#7dd3fc" stroke-width="1.5"/>
+                                <!-- Pleats -->
+                                <path d="M 164 135 Q 200 145, 236 135" fill="none" stroke="#7dd3fc" stroke-width="1.5"/>
+                                <path d="M 166 145 Q 200 155, 234 145" fill="none" stroke="#7dd3fc" stroke-width="1.5"/>
+
+                                <!-- White Cap / Hat -->
+                                <path d="M 150 85 C 145 60, 165 40, 200 40 C 235 40, 255 60, 250 85 C 220 95, 180 95, 150 85 Z" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.5"/>
+                                <path d="M 150 85 Q 200 105, 250 85" fill="none" stroke="#e5e7eb" stroke-width="2"/>
+                                <!-- Hat Fold/Seam Lines -->
+                                <path d="M 152 82 L 230 45 M 248 82 L 170 45" fill="none" stroke="#e5e7eb" stroke-width="1.5"/>
+
+                                <!-- Tray -->
+                                <!-- Base shadow -->
+                                <rect x="90" y="235" width="220" height="15" rx="5" fill="#9ca3af"/>
+                                <!-- Inner top -->
+                                <rect x="95" y="232" width="210" height="6" fill="#f1f5f9"/>
+                                <rect x="95" y="238" width="210" height="8" fill="#cbd5e1"/>
+                                
+                                <!-- Food on Tray -->
+                                <path d="M 130 235 A 15 8 0 0 1 160 235 Z" fill="#ea580c"/>
+                                <path d="M 170 235 A 20 10 0 0 1 210 235 Z" fill="#facc15"/>
+                                <path d="M 220 235 A 15 8 0 0 1 250 235 Z" fill="#fca5a5"/>
+
+                                <!-- Hands / Blue Gloves -->
+                                <!-- Left Hand -->
+                                <path d="M 85 225 C 80 210, 110 210, 120 235 C 125 250, 80 255, 85 225 Z" fill="#bae6fd" stroke="#7dd3fc" stroke-width="1.5"/>
+                                <!-- Right Hand -->
+                                <path d="M 315 225 C 320 210, 290 210, 280 235 C 275 250, 320 255, 315 225 Z" fill="#bae6fd" stroke="#7dd3fc" stroke-width="1.5"/>
+                                <!-- Finger lines holding tray -->
+                                <path d="M 95 240 L 115 240 M 97 245 L 112 245 M 92 235 L 112 235" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/>
+                                <path d="M 305 240 L 285 240 M 303 245 L 288 245 M 308 235 L 288 235" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/>
+                            </svg>
+                            <p class="text-xs text-center text-gray-500 mt-2 italic">Trang bị đầy đủ tạp dề, khẩu trang, mũ trùm và găng tay y tế.</p>
+                        </div>
+                        <!-- Image 2 -->
+                        <div>
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" class="w-full h-48 object-cover rounded-lg shadow-sm border border-gray-200">
+                                <!-- Grey Concrete Wall -->
+                                <rect width="400" height="120" fill="#d1d5db"/>
+                                <path d="M 50 20 L 60 40 M 350 80 L 330 60 M 300 30 L 310 50" stroke="#9ca3af" stroke-width="1" fill="none"/>
+                                
+                                <!-- Blue Glass Backsplash -->
+                                <rect y="120" width="400" height="130" fill="#0275d8"/>
+                                <path d="M 0 120 L 100 250 L 150 250 L 0 140 Z" fill="#ffffff" opacity="0.1"/>
+                                <path d="M 200 120 L 330 250 L 400 250 L 400 120 Z" fill="#ffffff" opacity="0.05"/>
+                                
+                                <!-- Socket & Wire -->
+                                <rect x="140" y="160" width="15" height="25" fill="#f3f4f6" rx="2" stroke="#d1d5db" stroke-width="1"/>
+                                <rect x="143" y="165" width="9" height="15" fill="#ffffff"/>
+                                <path d="M 148 165 C 150 130, 160 80, 150 0" fill="none" stroke="#1f2937" stroke-width="2"/>
+
+                                <!-- Stainless Steel Counter -->
+                                <rect y="250" width="400" height="50" fill="#9ca3af"/>
+                                <rect y="250" width="400" height="15" fill="#cbd5e1"/>
+
+                                <!-- Kaff Exhaust Hood -->
+                                <rect x="180" y="0" width="60" height="80" fill="#374151"/>
+                                <text x="210" y="55" fill="#6b7280" font-size="12" text-anchor="middle" font-weight="bold">KAFF</text>
+                                <!-- Curved glass -->
+                                <path d="M 130 100 Q 210 80 290 100 L 260 80 L 160 80 Z" fill="#111827"/>
+                                <!-- Control panel -->
+                                <rect x="185" y="85" width="50" height="8" fill="#000000" rx="2"/>
+                                <circle cx="210" cy="89" r="1.5" fill="#fef08a"/>
+
+                                <!-- Left Cooker -->
+                                <rect x="130" y="240" width="90" height="25" fill="#e5e7eb" rx="2" stroke="#9ca3af" stroke-width="1"/>
+                                <rect x="135" y="235" width="80" height="10" fill="#111827"/>
+                                <rect x="150" y="250" width="30" height="10" fill="#000000" rx="1"/>
+                                <text x="165" y="257" fill="#ef4444" font-size="6" text-anchor="middle" font-family="monospace">88</text>
+                                <circle cx="205" cy="252" r="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1"/>
+                                <circle cx="205" cy="252" r="4" fill="#d1d5db"/>
+
+                                <!-- Right Cooker (INDUCOOK) -->
+                                <rect x="225" y="235" width="100" height="35" fill="#e5e7eb" rx="2" stroke="#9ca3af" stroke-width="1"/>
+                                <rect x="230" y="230" width="90" height="12" fill="#111827"/>
+                                <rect x="225" y="255" width="100" height="2" fill="#dc2626"/>
+                                <text x="232" y="265" fill="#111827" font-size="6" font-weight="bold">INDUCOOK</text>
+                                <text x="275" y="265" fill="#ef4444" font-size="8" font-family="monospace">8.</text>
+                                <circle cx="310" cy="260" r="8" fill="#1f2937"/>
+                                <circle cx="310" cy="260" r="5" fill="#ef4444"/>
+
+                                <!-- Water Boiler (Right) -->
+                                <rect x="340" y="150" width="50" height="100" fill="#e5e7eb" rx="2" stroke="#9ca3af" stroke-width="1"/>
+                                <rect x="345" y="160" width="40" height="30" fill="#374151" rx="2"/>
+                                <text x="365" y="175" fill="#ef4444" font-size="10" font-family="monospace" text-anchor="middle">100</text>
+                                <circle cx="365" cy="210" r="5" fill="#d1d5db"/>
+                                <path d="M 365 200 L 365 210 M 355 205 L 375 205" stroke="#ef4444" stroke-width="3"/>
+                                <rect x="363" y="210" width="4" height="15" fill="#9ca3af"/>
+                                <rect x="350" y="230" width="30" height="25" fill="#ffffff" opacity="0.6" rx="1"/>
+
+                                <!-- Menu Poster (Top Left) -->
+                                <rect x="20" y="10" width="100" height="80" fill="#111827" stroke="#000000" stroke-width="3"/>
+                                <ellipse cx="70" cy="65" rx="35" ry="15" fill="#f59e0b"/>
+                                <ellipse cx="70" cy="62" rx="30" ry="12" fill="#dc2626"/>
+                                <text x="70" y="30" fill="#ffffff" font-size="10" font-weight="bold" text-anchor="middle">Buổi sáng</text>
+                                <text x="70" y="42" fill="#fca5a5" font-size="6" text-anchor="middle">Từ 07:00 đến 12:00</text>
+                                <rect x="30" y="40" width="10" height="20" fill="#d97706" rx="1" transform="rotate(-15 35 50)"/>
+                                
+                                <!-- Nestea Dispenser (Left edge) -->
+                                <rect x="-10" y="120" width="40" height="130" fill="#ffffff" rx="5" stroke="#d1d5db" stroke-width="1"/>
+                                <rect x="-5" y="140" width="30" height="60" fill="#0284c7" rx="5"/>
+                                <text x="10" y="175" fill="#ffffff" font-size="8" font-weight="bold" text-anchor="middle">NEST</text>
+                                <path d="M -5 210 L 25 210 M -5 215 L 25 215 M -5 220 L 25 220" stroke="#d1d5db" stroke-width="2"/>
+                            </svg>
+                            <p class="text-xs text-center text-gray-500 mt-2 italic">Trang bị thiết bị nhà bếp hiện đại, sạch sẽ và an toàn.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Checklist Ca Làm Việc -->
+                <div class="bg-vmRedDark text-white rounded-xl shadow-md p-6">
+                    <h3 class="font-bold text-lg mb-4 flex items-center gap-2">
+                        <i class="fas fa-clipboard-list"></i> Checklist Hàng Ngày
+                    </h3>
+                    
+                    <div class="space-y-4">
+                        <div>
+                            <h4 class="font-semibold text-vmRedLight mb-1 border-b border-vmRed pb-1 uppercase text-sm">Đầu ca</h4>
+                            <ul class="text-sm space-y-1 text-gray-200">
+                                <li><i class="far fa-square mr-2"></i> Kiểm tra đồng phục cá nhân.</li>
+                                <li><i class="far fa-square mr-2"></i> Lau sạch quầy kệ bằng cồn y tế.</li>
+                                <li><i class="far fa-square mr-2"></i> Chuẩn bị đầy đủ dụng cụ gắp, bao bì.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-vmRedLight mb-1 border-b border-vmRed pb-1 uppercase text-sm">Trong ca</h4>
+                            <ul class="text-sm space-y-1 text-gray-200">
+                                <li><i class="far fa-square mr-2"></i> Dọn ngay nếu đồ ăn rơi vãi.</li>
+                                <li><i class="far fa-square mr-2"></i> Thay găng tay nếu bị dơ rách.</li>
+                            </ul>
+                        </div>
+                        <div>
+                            <h4 class="font-semibold text-vmRedLight mb-1 border-b border-vmRed pb-1 uppercase text-sm">Cuối ca</h4>
+                            <ul class="text-sm space-y-1 text-gray-200">
+                                <li><i class="far fa-square mr-2"></i> Đổ rác, vệ sinh thùng rác.</li>
+                                <li><i class="far fa-square mr-2"></i> Rửa sạch và úp khô khay/kẹp.</li>
+                                <li><i class="far fa-square mr-2"></i> Lau khô sàn khu vực quầy.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-white border-t border-gray-200 mt-12 py-6">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="text-gray-500 text-sm">Ban Quản Lý Căn Tin - Hệ Thống Trường Việt Mỹ (Cơ Sở Âu Cơ)</p>
+            <p class="text-gray-400 text-xs mt-1">Tài liệu lưu hành nội bộ dành cho nhân viên bán hàng. Yêu cầu tuân thủ nghiêm ngặt.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
